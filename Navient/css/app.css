@@ -1,0 +1,41 @@
+
+body {
+    background-color: white;
+    color: #222222;
+    font-family: "Source Sans 3", sans-serif;
+    border-top: 10px solid #ff5e4b;
+}
+
+.grid-container {
+    max-width: 800px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 26px;
+    color: #ff5e4b;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+hr {
+    border-bottom: 3px solid #ff5e4b;
+}
+
+a {
+    color: #b83b2c;
+    text-decoration: underline;
+}
